@@ -6,7 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		4322BA732F28610600B6B9B6 /* WebKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4322BA6C2F28606500B6B9B6 /* WebKit.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
+		4322BA6C2F28606500B6B9B6 /* WebKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = WebKit.framework; path = System/Library/Frameworks/WebKit.framework; sourceTree = SDKROOT; };
 		434DF59A2F206B8D0073D53D /* Bullseye.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Bullseye.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
@@ -36,16 +41,26 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4322BA732F28610600B6B9B6 /* WebKit.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		4322BA6B2F28606500B6B9B6 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				4322BA6C2F28606500B6B9B6 /* WebKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 		434DF5912F206B8D0073D53D = {
 			isa = PBXGroup;
 			children = (
 				434DF59C2F206B8D0073D53D /* Bullseye */,
+				4322BA6B2F28606500B6B9B6 /* Frameworks */,
 				434DF59B2F206B8D0073D53D /* Products */,
 			);
 			sourceTree = "<group>";

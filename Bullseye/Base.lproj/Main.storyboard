@@ -17,9 +17,8 @@
                         <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="ri5-9H-aF4">
-                                <rect key="frame" x="0.0" y="-9" width="852" height="402"/>
-                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFit" horizontalHuggingPriority="251" verticalHuggingPriority="251" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="ri5-9H-aF4">
+                                <rect key="frame" x="-140" y="-46" width="1132" height="485"/>
                             </imageView>
                             <label opaque="NO" userInteractionEnabled="NO" contentMode="left" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" text="Put the Bull's Eye as close as possible to:" textAlignment="natural" lineBreakMode="tailTruncation" baselineAdjustment="alignBaselines" adjustsFontSizeToFit="NO" translatesAutoresizingMaskIntoConstraints="NO" id="caS-aV-NY1">
                                 <rect key="frame" x="206" y="40" width="396" height="25"/>
@@ -62,7 +61,7 @@
                                 </connections>
                             </slider>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MRk-DL-k0S">
-                                <rect key="frame" x="140" y="331" width="32" height="32"/>
+                                <rect key="frame" x="140" y="414" width="32" height="32"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <inset key="imageEdgeInsets" minX="0.0" minY="0.0" maxX="2.2250738585072014e-308" maxY="0.0"/>
                                 <state key="normal" image="StartOverIcon" backgroundImage="SmallButton"/>
@@ -127,6 +126,12 @@
                         </subviews>
                         <viewLayoutGuide key="safeArea" id="6Tk-OE-BBY"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
+                        <constraints>
+                            <constraint firstItem="ri5-9H-aF4" firstAttribute="top" secondItem="8bC-Xf-vdC" secondAttribute="top" constant="-46" id="7Cx-U7-3q1"/>
+                            <constraint firstAttribute="bottom" secondItem="ri5-9H-aF4" secondAttribute="bottom" constant="-46" id="WhK-It-3yd"/>
+                            <constraint firstAttribute="trailing" secondItem="ri5-9H-aF4" secondAttribute="trailing" constant="-140" id="jJ6-yv-iFa"/>
+                            <constraint firstItem="ri5-9H-aF4" firstAttribute="leading" secondItem="8bC-Xf-vdC" secondAttribute="leading" constant="-140" id="oKt-7n-kOi"/>
+                        </constraints>
                     </view>
                     <connections>
                         <outlet property="roundLabel" destination="ApS-aD-xIK" id="ZJa-8V-kou"/>
@@ -137,7 +142,7 @@
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="dkx-z0-nzr" sceneMemberID="firstResponder"/>
             </objects>
-            <point key="canvasLocation" x="-213.38028169014086" y="92.36641221374046"/>
+            <point key="canvasLocation" x="-214.08450704225353" y="90.839694656488547"/>
         </scene>
         <!--About View Controller-->
         <scene sceneID="hJ7-g1-jSm">
@@ -179,6 +184,9 @@
                         <viewLayoutGuide key="safeArea" id="Igp-ne-yNb"/>
                         <color key="backgroundColor" systemColor="systemBackgroundColor"/>
                     </view>
+                    <connections>
+                        <outlet property="webView" destination="Lxc-Zx-OG8" id="Fvv-EX-oec"/>
+                    </connections>
                 </viewController>
                 <placeholder placeholderIdentifier="IBFirstResponder" id="HUN-mS-BPd" userLabel="First Responder" customClass="UIResponder" sceneMemberID="firstResponder"/>
             </objects>
